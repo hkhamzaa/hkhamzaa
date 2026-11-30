@@ -204,11 +204,6 @@ Pitched **RelyBill**, a marketplace aggregation platform for service-based SMEs 
 |---|---------|-------------|
 | 1. | [**Call Recorder**](https://github.com/hkhamzaa/call-recorder) | Android APK application for call recording, built in Kotlin. |
 
-### Systems / DSA / Coursework
-
-| # | Project | Description |
-|---|---------|-------------|
-| 1. | [**City Navigation System**](https://github.com/hkhamzaa/City_Navigation_System) | Graph-based navigation system mapping Islamabad from scratch, using shortest-path algorithms (Dijkstra, A*, and more) — DSA coursework. |
 
 ---
 
