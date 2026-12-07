@@ -13,7 +13,7 @@ I build real systems, not just coursework - 7 live client websites, production b
 🛰️ Shipped **Wanderer** at the **NASA Space Apps Challenge 2026**
 🎬 AI video creator & editor · 📸 Photographer & videographer ([@hamzaaphotos](https://www.instagram.com/hamzaaphotos/))
 🌱 Currently deep in **Agentic AI** and LLM-driven automation
-📫 Reach me at **hamza.iqbal4170@gmail.com**
+📫 Reach me at **hamza.iqbal4170@gmail.com** on email
 
 <p align="center">
 <a href="https://www.instagram.com/hamzaaphotos/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
