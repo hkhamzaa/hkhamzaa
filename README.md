@@ -68,7 +68,7 @@ I founded **Imagerin**, a product & service based innovation hub - one team that
 
 ---
 
-## 🌐 Client Work - Live Websites
+## 🌐 Client Work - Live Websites across multiple countries
 
 Production websites I designed and shipped end-to-end for real businesses in Saudi Arabia and Pakistan.
 
