@@ -88,7 +88,7 @@ Production websites I designed and shipped end-to-end for real businesses in Sau
 
 [**Claude Plan Sharing**](https://github.com/hkhamzaa/claude-plan-sharing) is a tool to divide token and usage sessions equally among **N people**, with multiple flexible sharing options, including the ability to share a session with anyone else.
 
-## 🎬 My Automated AI YouTube Channel
+## 🎬 My Fully Automated AI YouTube Channel
 
 <div align="center">
 
