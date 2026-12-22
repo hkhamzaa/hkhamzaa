@@ -11,7 +11,7 @@ I build real systems, not just coursework - clients in 7+ countries, production 
 💼 Ex Full-Stack Developer @ **Contour Systems** · Previously Full-Stack Dev Intern @ **EmbedAIot**
 🚀 Leading **Detecto** - a multi-threat CCTV anomaly detection system heading toward a commercial startup
 🛰️ Shipped **Wanderer** at the **NASA Space Apps Challenge 2026**
-🎬 AI video creator & editor · 📸 Photographer & videographer ([@hamzaaphotos](https://www.instagram.com/hamzaaphotos/))
+🎬 AI video creator & editor (freelancing) · 📸 Photographer & videographer ([@hamzaaphotos](https://www.instagram.com/hamzaaphotos/))
 🌱 Currently deep in **Agentic AI** and LLM-driven automation
 📫 Reach me at **hamza.iqbal4170@gmail.com** via email
 
