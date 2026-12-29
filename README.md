@@ -9,7 +9,7 @@ I build real systems, not just coursework - clients in 7+ countries, production 
 🏢 Founder of **[Imagerin](https://imagerin.com)** - product & service based innovation hub: websites, apps, AI, video, design and automation under one roof
 🎓 Computer Science @ **NUST**
 💼 Ex Full-Stack Developer @ **Contour Systems** · Previously Full-Stack Dev Intern @ **EmbedAIot**
-🚀 Leading **Detecto** - a multi-threat CCTV anomaly detection system heading toward a commercial startup
+🚀 Leading **Detecto** - a multi threat CCTV anomaly detection system heading toward a commercial startup
 🛰️ Shipped **Wanderer** at the **NASA Space Apps Challenge 2026**
 🎬 AI video creator & editor (freelancing) · 📸 Photographer & videographer ([@hamzaaphotos](https://www.instagram.com/hamzaaphotos/))
 🌱 Currently in **Agentic AI** and LLM-driven automations
