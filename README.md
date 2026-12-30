@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&pause=1000&color=F75C7E&center=true&vCenter=true&repeat=true&width=650&lines=Hamza+Iqbal+here+%F0%9F%91%8B;Founder+%40+Imagerin;AI+Engineer;Full-Stack+Developer;AI+Videos+Creator+%26+Editor;Photographer+%26+Videographer;Hamza+Iqbal+here+%F0%9F%91%8B" alt="Typing SVG" />
 </a>
 
-I build real systems, not just coursework - clients in 7+ countries, production backend APIs, an IoT-integrated energy platform, a computer-vision threat detection system now becoming a startup, and a fully automated AI video pipeline running 24/7
+I build real systems, not just coursework -- clients in 7+ countries, production backend APIs, an IoT-integrated energy platform, a computer-vision threat detection system now becoming a startup, and a fully automated AI video pipeline running 24/7.
 
 🏢 Founder of **[Imagerin](https://imagerin.com)** - product & service based innovation hub: websites, apps, AI, video, design and automation under one roof
 🎓 Computer Science @ **NUST**
